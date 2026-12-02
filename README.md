@@ -13,5 +13,5 @@ A phone-first, installable web app (PWA) that turns a hummed idea into a song:
 
 Open it in Chrome on your phone and tap **Install** to put it on your home screen. Works offline after the first visit.
 
-Concept and design by **Ovidiu Mircea Demetrian (Ovi)**, built with Claude.
+Design by **Ovidiu Mircea Demetrian (Ovi)**, built with Claude.
 Not affiliated with Suno or any other company whose service it links to.
