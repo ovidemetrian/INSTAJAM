@@ -1,7 +1,7 @@
 // InstaJam offline worker
 // Pages, manifest and scripts: network first, so every update reaches the phone; the stored copy is used only when offline.
 // Videos and icons: stored copy first (they rarely change and are the heaviest files).
-const CACHE = "instajam-v66-r1";
+const CACHE = "instajam-v66-r2";
 const FILES = ["./", "index.html", "mix.html", "studio.html", "manifest.json", "icon-192.png", "icon-512.png", "intro.mp4", "mobius.mp4"];
 
 self.addEventListener("install", e => {
