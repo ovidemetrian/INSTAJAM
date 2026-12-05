@@ -15,3 +15,6 @@ Open it in Chrome on your phone and tap **Install** to put it on your home scree
 
 Design by **Ovidiu Mircea Demetrian (Ovi)**, built with Claude.
 Not affiliated with Suno or any other company whose service it links to.
+
+## License
+© 2026 Ovidiu Demetrian (Ovi) / Media Content Delivery LLC. All rights reserved. See [LICENSE](LICENSE). No reuse, redistribution or AI training without written permission.
